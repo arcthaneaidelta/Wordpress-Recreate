@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+:root {
+  --color-gold: #F5A31E;
+  --color-gold-hover: #ed9d1c;
+  --color-green: #69A65D;
+  --color-green-icon: #6AA45D;
+  --color-teal: #01AA90;
+  --color-heading: #121212;
+  --color-body: #4F5E71;
+  --color-muted: #AAAFB6;
+  --color-bg-grey: #F7F7F7;
+  --color-bg-pill: #F2F4F4;
+  --color-border-header: #E8EDF1;
+  --color-border-card: #E8E8E8;
+  --color-footer-bg: #1E1E1E;
+  --color-footer-divider: #383D43;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-urbanist), Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-body);
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+/* Container matching Elementor 1272px boxed container */
+.site-container {
+  width: 100%;
+  max-width: 1272px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+@media (min-width: 1320px) {
+  .site-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+/* Long-form SEO section typography matching Elementor .elementor-element-2870e94 */
+.seo-longform p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: #4F5E71;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+.seo-longform h3 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #121212;
+  margin-top: 32px;
+  margin-bottom: 14px;
+}
+
+.seo-longform h4 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #121212;
+  margin-top: 28px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 767px) {
+  .seo-longform h3 {
+    font-size: 22px;
+  }
+  .seo-longform h4 {
+    font-size: 20px;
+  }
+}
+
+.seo-longform a {
+  color: #F5A31E;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.seo-longform a:hover {
+  color: #d88c11;
+}
+
+/* Tour single overview rich content */
+.tour-rich-content p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #4F5E71;
+  margin-bottom: 16px;
+}
+
+.tour-rich-content a {
+  color: #F5A31E;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.tour-rich-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin: 16px 0;
+}
+
+.tour-rich-content hr {
+  border: 0;
+  border-top: 1px solid #E8EDF1;
+  margin: 24px 0;
+}
+
+.tour-rich-content h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #121212;
+  margin-top: 8px;
+  margin-bottom: 14px;
+}
+
+.tour-rich-content h4:empty {
+  display: none;
+}
+
+.tour-rich-content ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 16px 0;
+  column-gap: 28px;
+}
+
+@media (max-width: 640px) {
+  .tour-rich-content ul {
+    column-count: 1 !important;
+  }
+}
+
+.tour-rich-content ul li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #4F5E71;
+  break-inside: avoid;
+}
+
+.tour-rich-content ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: #69A65D;
+}
+
+/* Blog article & legal rich content */
+.article-rich-content p {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+  color: #4F5E71;
+  margin-bottom: 18px;
+}
+
+.article-rich-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #121212;
+  margin-top: 34px;
+  margin-bottom: 16px;
+}
+
+.article-rich-content h3 {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #121212;
+  margin-top: 26px;
+  margin-bottom: 12px;
+}
+
+.article-rich-content h4 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #121212;
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+.article-rich-content figure {
+  margin: 22px 0;
+}
+
+.article-rich-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.article-rich-content ul {
+  list-style: disc;
+  padding-left: 24px;
+  margin-bottom: 20px;
+}
+
+.article-rich-content ul li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  color: #4F5E71;
+}
+
+.article-rich-content a {
+  color: #F5A31E;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* FAQ answer HTML */
+.faq-answer-content p {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #555555;
+}
+
+.faq-answer-content p:last-child {
+  margin-bottom: 0;
+}
+
+.faq-answer-content img.emoji {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  vertical-align: -3px;
+  margin-right: 4px;
+}
